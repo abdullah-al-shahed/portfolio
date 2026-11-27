@@ -2,11 +2,7 @@
 
 Personal portfolio of **MD. Abdullah Al Shahed**, a Junior Full Stack Developer based in Chattogram, Bangladesh. It presents my skills, education, experience, and project case studies in a dark, responsive, accessibility-minded interface.
 
-# MD. Abdullah Al Shahed — Portfolio
-
-Personal portfolio of **MD. Abdullah Al Shahed**, a Junior Full Stack Developer ... interface.
-
-**Live site:** https://abdullahalshahed.vercel.app/
+**Live site:** [abdullahalshahed.vercel.app](https://abdullahalshahed.vercel.app)
 
 ## Features
 
@@ -41,7 +37,7 @@ Personal portfolio of **MD. Abdullah Al Shahed**, a Junior Full Stack Developer 
 
 ```bash
 git clone https://github.com/abdullah-al-shahed/portfolio.git
-cd shahed-portfolio
+cd portfolio
 npm install
 npm run dev
 ```
@@ -56,7 +52,7 @@ Copy the example file and fill in your values:
 cp .env.example .env.local
 ```
 
-See `.env.example` for the variables the project reads. The site URL used for SEO (canonical links, sitemap, Open Graph) is configured in `lib/site.js`.
+See `.env.example` for the variables the project reads. The site URL used for SEO (canonical links, sitemap, Open Graph) is configured in `lib/site.js`, and can be overridden with `NEXT_PUBLIC_SITE_URL`.
 
 ### Scripts
 
@@ -100,7 +96,7 @@ Edit `data/portfolio.js`. The section components read everything from this file.
 
 1. Add a screenshot to `public/projects/` (about 1600×1000 works best), for example `my-project.png`.
 2. Open `data/projects.js` and add a new object to the `projects` array. A commented template is included at the bottom of that file.
-3. Keep `slug` unique and set `featured: false` and `isPlaceholder: false`.
+3. Keep `slug` unique and set `isPlaceholder: false`. Only one project should have `featured: true`; it appears as the large card.
 
 The Projects section card and the `/projects/<slug>` page are created automatically. Placeholder projects (`isPlaceholder: true`) only appear in development and are hidden in production builds.
 
@@ -114,6 +110,7 @@ Colors, fonts, and design tokens are defined in the `@theme` block of `app/globa
 
 ## Featured Projects
 
+- **MentorLagbe** — tuition and mentorship platform with role-based access, tutor and admin dashboards, and Stripe-powered Pro plans (Next.js, TypeScript, Express, MongoDB, Stripe)
 - **BookNook** — full-stack online library management system (Next.js, Express, MongoDB, Better Auth)
 - **BazarDor** — daily commodity price tracker with category filters and a live price ticker
 - **FitLog** — dark-themed workout planner with a daily five-lift cap and live metrics
@@ -126,11 +123,11 @@ The project is ready to deploy on [Vercel](https://vercel.com) or any host that 
 
 1. Push the repository to GitHub.
 2. Import it in Vercel and add the environment variables from `.env.example`.
-3. Set the production URL in `lib/site.js` so canonical links, the sitemap, and social previews use the right domain.
+3. Optionally set `NEXT_PUBLIC_SITE_URL` in Vercel, or edit `lib/site.js`, so canonical links, the sitemap, and social previews use the right domain.
 
 ## Contact
 
-- Email: [alshahed6951@gmail.com](mailto:alshahed6951@gmail.com)
+- Email: [alshahed.dev@gmail.com](mailto:alshahed.dev@gmail.com)
 - GitHub: [abdullah-al-shahed](https://github.com/abdullah-al-shahed)
 - LinkedIn: [md-abdullah-al-shahed](https://www.linkedin.com/in/md-abdullah-al-shahed/)
 

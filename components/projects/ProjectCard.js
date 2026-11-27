@@ -99,7 +99,7 @@ export default function ProjectCard({ project, featured = false }) {
             <StackChips stack={project.stack} className="mt-5" />
 
             <div className="mt-7 flex flex-col gap-3 pt-1 sm:flex-row sm:flex-wrap">
-              <ButtonLink href={projectHref} variant="secondary">
+              <ButtonLink href={projectHref}>
                 View case study
                 <ArrowRight
                   size={15}
@@ -111,8 +111,7 @@ export default function ProjectCard({ project, featured = false }) {
                 <ButtonLink
                   href={project.links.live}
                   external
-                  variant="ghost"
-                  className="sm:justify-start"
+                  variant="secondary"
                 >
                   Live site
                   <ArrowUpRight size={15} aria-hidden="true" />
@@ -180,7 +179,7 @@ export default function ProjectCard({ project, featured = false }) {
         <div className="mt-auto flex items-center justify-between gap-3 pt-6">
           <Link
             href={projectHref}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-soft transition-colors hover:text-ink"
+            className="inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-3.5 py-1.5 text-xs font-medium text-accent transition-all hover:border-accent/60 hover:bg-accent/20 hover:text-ink"
           >
             View details
             <ArrowRight
@@ -198,7 +197,7 @@ export default function ProjectCard({ project, featured = false }) {
               href={project.links.live}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-xs text-muted transition-colors hover:text-accent"
+              className="inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-xs font-medium text-soft transition-colors hover:text-accent"
             >
               Live site
               <ArrowUpRight size={13} aria-hidden="true" />

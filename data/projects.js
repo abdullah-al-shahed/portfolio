@@ -1,11 +1,53 @@
 export const projects = [
+    {
+    slug: "mentorlagbe",
+    name: "MentorLagbe – Smart Tuition & Mentorship Platform",
+    shortName: "MentorLagbe",
+    tagline: "Tuition and mentorship platform",
+    type: "Full-stack web application",
+    featured: true,
+    isPlaceholder: false,
+    image: "/projects/mentorlagbe.png",
+    imageAlt:
+      "MentorLagbe home page showing the hero section and featured tuition batches.",
+    summary:
+      "A tuition platform where tutors post batches, students apply and track status, and admins moderate listings and revenue.",
+    description:
+      "MentorLagbe connects students with verified tutors. Tutors post tuition batches, students apply and track their application status, and admins moderate listings and monitor revenue. The app uses role-based access for students, tutors, and admins, server-side search with filters and pagination, and a free plan limit with a Pro upgrade through Stripe Checkout. It is built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui on the client, and Express, MongoDB, and Better Auth on the server.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "Stripe",
+    ],
+    features: [
+      "Role-based access for students, tutors, and admins",
+      "Tuition search with filters and pagination",
+      "Student apply form with duplicate prevention",
+      "Tutor dashboard to post, edit, close, and manage applicants",
+      "Admin dashboard for user roles, approvals, and Stripe transactions",
+      "Free plan limit with Pro upgrade via Stripe Checkout",
+    ],
+    links: {
+      live: "https://mentorlagbe-client-shahed.vercel.app/",
+      client: "https://github.com/abdullah-al-shahed/mentorlagbe-client",
+      server: "https://github.com/abdullah-al-shahed/mentorlagbe-server",
+    },
+    status: "Live project",
+    contentPlaceholders: { challenges: [], improvements: [] },
+  },
+
   {
     slug: "booknook",
     name: "BookNook – Online Library Management System",
     shortName: "BookNook",
     tagline: "Online library management system",
     type: "Full-stack web application",
-    featured: true,
+    featured: false,
     isPlaceholder: false,
     image: "/projects/booknook.png",
     imageAlt:
